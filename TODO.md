@@ -1,1 +1,5 @@
 Useful features:
+<ul>
+<li>File transfer between users, not through the server.</li>
+<li>Browse function to browse for server config file in the client</li>
+</ul>
