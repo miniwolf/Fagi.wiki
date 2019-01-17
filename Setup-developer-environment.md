@@ -27,3 +27,14 @@
 3. test/lib
 - Needed for `test`
 
+## Dependencies needed
+1. fagiClient
+- shared
+2. fagiServer
+- shared
+3. shared
+4. test
+- fagiClient, shared
+
+## Resource folder
+`fagiClient/resources`
