@@ -2,30 +2,13 @@
 
 1. Clone fagi
 - git clone https://github.com/miniwolf/Fagi.git
-2. Open IntelliJ and click Import Project
-3. Select the directory that was cloned into
+2. Open IntelliJ and click "Open"
+3. Select the build.gradle.kts file in the root of the project folder
 
 ## Requirements
-1. OpenJDK 11
+1. OpenJDK 21
 - Remember to setup the SDK in Project Structure
-
-## Setting up Module Project Structure
-1. fagiClient
-- root/fagiClient
-2. fagiServer
-- root/fagiServer
-3. shared
-- root/shared
-4. test
-- root/test
-
-## Libraries to create
-1. external/javafx/<your platform>/lib/
-- Needed for `fagiClient`, `test`
-2. external/gson-2.7.jar
-- Needed for `fagiServer`, `shared`
-3. test/lib
-- Needed for `test`
+- Also go to gradle settings and select "Project SDK" as Gradle JVM. This ensures that gradle and intellij uses the same JDK.
 
 ## Dependencies needed
 1. fagiClient
@@ -33,8 +16,6 @@
 2. fagiServer
 - shared
 3. shared
-4. test
-- fagiClient, shared
 
 ## Resource folder
-`fagiClient/resources`
+`fagiClient/src/main/resources`
